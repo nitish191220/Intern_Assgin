@@ -58,7 +58,7 @@ export function AppSidebar() {
           <div className="flex items-center gap-2">
             {!collapsed && (
               <h1 className="text-xl font-bold text-sidebar-primary">
-                CRM Pro
+                LinkBird
               </h1>
             )}
             {collapsed && (
